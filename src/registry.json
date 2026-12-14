@@ -1,0 +1,563 @@
+{
+  "nmap": {
+    "label": "Nmap",
+    "prefix": "nmap",
+    "positional": true,
+    "flags": [
+      {
+        "flag": "-sV",
+        "label": "Service version detection",
+        "type": "b"
+      },
+      {
+        "flag": "-p",
+        "label": "Ports",
+        "type": "t"
+      },
+      {
+        "flag": "-n",
+        "label": "Disable DNS resolution",
+        "type": "b"
+      },
+      {
+        "flag": "-oN",
+        "label": "Normal output file",
+        "type": "t"
+      }
+    ]
+  },
+  "dig": {
+    "label": "DNS lookup",
+    "prefix": "dig",
+    "positional": true,
+    "flags": [
+      {
+        "flag": "+short",
+        "label": "Short output",
+        "type": "b"
+      },
+      {
+        "flag": "+trace",
+        "label": "Trace delegation",
+        "type": "b"
+      }
+    ]
+  },
+  "curl": {
+    "label": "HTTP client",
+    "prefix": "curl",
+    "positional": true,
+    "flags": [
+      {
+        "flag": "-I",
+        "label": "Headers only",
+        "type": "b"
+      },
+      {
+        "flag": "-v",
+        "label": "Verbose output",
+        "type": "b"
+      },
+      {
+        "flag": "-L",
+        "label": "Follow redirects",
+        "type": "b"
+      },
+      {
+        "flag": "-o",
+        "label": "Output file",
+        "type": "t"
+      },
+      {
+        "flag": "--max-time",
+        "label": "Timeout seconds",
+        "type": "n"
+      }
+    ]
+  },
+  "wget": {
+    "label": "Download client",
+    "prefix": "wget",
+    "positional": true,
+    "flags": [
+      {
+        "flag": "-O",
+        "label": "Output file",
+        "type": "t"
+      },
+      {
+        "flag": "--timeout",
+        "label": "Timeout seconds",
+        "type": "n"
+      },
+      {
+        "flag": "-q",
+        "label": "Quiet mode",
+        "type": "b"
+      }
+    ]
+  },
+  "openssl": {
+    "label": "TLS client",
+    "prefix": "openssl s_client",
+    "positional": false,
+    "flags": [
+      {
+        "flag": "-connect",
+        "label": "Host and port",
+        "type": "t"
+      },
+      {
+        "flag": "-servername",
+        "label": "SNI hostname",
+        "type": "t"
+      },
+      {
+        "flag": "-showcerts",
+        "label": "Show certificates",
+        "type": "b"
+      }
+    ]
+  },
+  "httpx": {
+    "label": "HTTP probing",
+    "prefix": "httpx",
+    "positional": false,
+    "flags": [
+      {
+        "flag": "-u",
+        "label": "URL",
+        "type": "t"
+      },
+      {
+        "flag": "-l",
+        "label": "Input file",
+        "type": "t"
+      },
+      {
+        "flag": "-sc",
+        "label": "Status code",
+        "type": "b"
+      },
+      {
+        "flag": "-title",
+        "label": "Page title",
+        "type": "b"
+      },
+      {
+        "flag": "-td",
+        "label": "Technology detection",
+        "type": "b"
+      },
+      {
+        "flag": "-o",
+        "label": "Output file",
+        "type": "t"
+      }
+    ]
+  },
+  "subfinder": {
+    "label": "Subdomain discovery",
+    "prefix": "subfinder",
+    "positional": false,
+    "flags": [
+      {
+        "flag": "-d",
+        "label": "Domain",
+        "type": "t"
+      },
+      {
+        "flag": "-dL",
+        "label": "Domain list",
+        "type": "t"
+      },
+      {
+        "flag": "-silent",
+        "label": "Quiet output",
+        "type": "b"
+      },
+      {
+        "flag": "-o",
+        "label": "Output file",
+        "type": "t"
+      }
+    ]
+  },
+  "assetfinder": {
+    "label": "Asset discovery",
+    "prefix": "assetfinder",
+    "positional": true,
+    "flags": [
+      {
+        "flag": "--subs-only",
+        "label": "Subdomains only",
+        "type": "b"
+      }
+    ]
+  },
+  "whatweb": {
+    "label": "Technology identification",
+    "prefix": "whatweb",
+    "positional": true,
+    "flags": [
+      {
+        "flag": "-v",
+        "label": "Verbose output",
+        "type": "b"
+      }
+    ]
+  },
+  "exiftool": {
+    "label": "Metadata inspection",
+    "prefix": "exiftool",
+    "positional": true,
+    "flags": [
+      {
+        "flag": "-G",
+        "label": "Group names",
+        "type": "b"
+      },
+      {
+        "flag": "-s",
+        "label": "Short tag names",
+        "type": "b"
+      }
+    ]
+  },
+  "searchsploit": {
+    "label": "Local vulnerability reference search",
+    "prefix": "searchsploit",
+    "positional": true,
+    "flags": [
+      {
+        "flag": "-t",
+        "label": "Search titles only",
+        "type": "b"
+      },
+      {
+        "flag": "-j",
+        "label": "JSON output",
+        "type": "b"
+      }
+    ]
+  },
+  "ffuf": {
+    "label": "Web content discovery",
+    "prefix": "ffuf",
+    "positional": false,
+    "flags": [
+      {
+        "flag": "-u",
+        "label": "URL containing FUZZ",
+        "type": "t"
+      },
+      {
+        "flag": "-w",
+        "label": "Wordlist",
+        "type": "t"
+      },
+      {
+        "flag": "-t",
+        "label": "Threads",
+        "type": "n"
+      },
+      {
+        "flag": "-rate",
+        "label": "Requests per second",
+        "type": "n"
+      },
+      {
+        "flag": "-fc",
+        "label": "Filter status codes",
+        "type": "t"
+      },
+      {
+        "flag": "-o",
+        "label": "Output file",
+        "type": "t"
+      }
+    ]
+  },
+  "gobuster": {
+    "label": "Directory discovery",
+    "prefix": "gobuster dir",
+    "positional": false,
+    "flags": [
+      {
+        "flag": "-u",
+        "label": "URL",
+        "type": "t"
+      },
+      {
+        "flag": "-w",
+        "label": "Wordlist",
+        "type": "t"
+      },
+      {
+        "flag": "-t",
+        "label": "Threads",
+        "type": "n"
+      },
+      {
+        "flag": "-x",
+        "label": "Extensions",
+        "type": "t"
+      },
+      {
+        "flag": "-o",
+        "label": "Output file",
+        "type": "t"
+      }
+    ]
+  },
+  "feroxbuster": {
+    "label": "Content discovery",
+    "prefix": "feroxbuster",
+    "positional": false,
+    "flags": [
+      {
+        "flag": "-u",
+        "label": "URL",
+        "type": "t"
+      },
+      {
+        "flag": "-w",
+        "label": "Wordlist",
+        "type": "t"
+      },
+      {
+        "flag": "-t",
+        "label": "Threads",
+        "type": "n"
+      },
+      {
+        "flag": "-x",
+        "label": "Extensions",
+        "type": "t"
+      },
+      {
+        "flag": "-o",
+        "label": "Output file",
+        "type": "t"
+      }
+    ]
+  },
+  "katana": {
+    "label": "Web crawling",
+    "prefix": "katana",
+    "positional": false,
+    "flags": [
+      {
+        "flag": "-u",
+        "label": "URL",
+        "type": "t"
+      },
+      {
+        "flag": "-d",
+        "label": "Crawl depth",
+        "type": "n"
+      },
+      {
+        "flag": "-o",
+        "label": "Output file",
+        "type": "t"
+      }
+    ]
+  },
+  "dnsx": {
+    "label": "DNS resolution",
+    "prefix": "dnsx",
+    "positional": false,
+    "flags": [
+      {
+        "flag": "-l",
+        "label": "Input file",
+        "type": "t"
+      },
+      {
+        "flag": "-a",
+        "label": "A records",
+        "type": "b"
+      },
+      {
+        "flag": "-aaaa",
+        "label": "AAAA records",
+        "type": "b"
+      },
+      {
+        "flag": "-cname",
+        "label": "CNAME records",
+        "type": "b"
+      },
+      {
+        "flag": "-o",
+        "label": "Output file",
+        "type": "t"
+      }
+    ]
+  },
+  "waybackurls": {
+    "label": "Historical URL lookup",
+    "prefix": "waybackurls",
+    "positional": true,
+    "flags": []
+  },
+  "gau": {
+    "label": "Historical URL lookup",
+    "prefix": "gau",
+    "positional": true,
+    "flags": [
+      {
+        "flag": "--threads",
+        "label": "Threads",
+        "type": "n"
+      }
+    ]
+  },
+  "host": {
+    "label": "DNS lookup",
+    "prefix": "host",
+    "positional": true,
+    "flags": [
+      {
+        "flag": "-t",
+        "label": "Record type",
+        "type": "t"
+      }
+    ]
+  },
+  "nslookup": {
+    "label": "DNS lookup",
+    "prefix": "nslookup",
+    "positional": true,
+    "flags": []
+  },
+  "ping": {
+    "label": "Connectivity test",
+    "prefix": "ping",
+    "positional": true,
+    "flags": [
+      {
+        "flag": "-c",
+        "label": "Packet count",
+        "type": "n"
+      }
+    ]
+  },
+  "traceroute": {
+    "label": "Route diagnostics",
+    "prefix": "traceroute",
+    "positional": true,
+    "flags": [
+      {
+        "flag": "-n",
+        "label": "Numeric addresses",
+        "type": "b"
+      }
+    ]
+  },
+  "whois": {
+    "label": "Registration lookup",
+    "prefix": "whois",
+    "positional": true,
+    "flags": []
+  },
+  "jq": {
+    "label": "JSON processing",
+    "prefix": "jq",
+    "positional": true,
+    "flags": [
+      {
+        "flag": "-r",
+        "label": "Raw output",
+        "type": "b"
+      },
+      {
+        "flag": "-c",
+        "label": "Compact output",
+        "type": "b"
+      }
+    ]
+  },
+  "grep": {
+    "label": "Text search",
+    "prefix": "grep",
+    "positional": true,
+    "flags": [
+      {
+        "flag": "-i",
+        "label": "Ignore case",
+        "type": "b"
+      },
+      {
+        "flag": "-n",
+        "label": "Line numbers",
+        "type": "b"
+      },
+      {
+        "flag": "-E",
+        "label": "Extended regex",
+        "type": "b"
+      }
+    ]
+  },
+  "sha256sum": {
+    "label": "File integrity",
+    "prefix": "sha256sum",
+    "positional": true,
+    "flags": []
+  },
+  "file": {
+    "label": "File identification",
+    "prefix": "file",
+    "positional": true,
+    "flags": [
+      {
+        "flag": "-b",
+        "label": "Brief output",
+        "type": "b"
+      }
+    ]
+  },
+  "ls": {
+    "label": "Directory listing",
+    "prefix": "ls",
+    "positional": true,
+    "flags": [
+      {
+        "flag": "-l",
+        "label": "Long listing",
+        "type": "b"
+      },
+      {
+        "flag": "-a",
+        "label": "Include hidden entries",
+        "type": "b"
+      }
+    ]
+  },
+  "head": {
+    "label": "Read file prefix",
+    "prefix": "head",
+    "positional": true,
+    "flags": [
+      {
+        "flag": "-n",
+        "label": "Line count",
+        "type": "n"
+      }
+    ]
+  },
+  "tail": {
+    "label": "Read file suffix",
+    "prefix": "tail",
+    "positional": true,
+    "flags": [
+      {
+        "flag": "-n",
+        "label": "Line count",
+        "type": "n"
+      }
+    ]
+  }
+}
